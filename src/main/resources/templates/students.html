@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Students Managements</title>
+</head>
+
+<body>
+	<h2>Add Student</h2>
+
+	<form th:action="@{/students/save}" method="post">
+
+		<label>ID:</label>
+		<input type="number" name="id" />
+		<br /><br />
+
+		<label>Name:</label>
+		<input type="text" name="name" />
+		<br /><br />
+
+		<button type="submit">Save</button>
+
+	</form>
+</body>
+
+</html>
